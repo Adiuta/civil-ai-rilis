@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SipilDesk · Laporan Proyek Konstruksi</title>
+  <style>
+    :root { --bg: #F3F3F3; --card: #FFFFFF; --text: #1A1A1A; --muted: #595959; --border: #DEDEDE; --accent: #005FB8; }
+    @media (prefers-color-scheme: dark) {
+      :root { --bg: #202020; --card: #2D2D2D; --text: #FFFFFF; --muted: #C8C8C8; --border: #3A3A3A; --accent: #60CDFF; }
+    }
+    html, body { margin: 0; background: var(--bg); color: var(--text); }
+    body { font: 16px/1.6 "Segoe UI Variable Text", "Segoe UI", system-ui, -apple-system, Roboto, sans-serif; }
+    main { max-width: 720px; margin: 0 auto; padding: 32px 16px 56px; }
+    article { background: var(--card); border: 1px solid var(--border); border-radius: 8px; padding: 24px clamp(16px, 4vw, 32px); }
+    h1 { font-size: 1.8rem; margin: 0 0 4px; }
+    h2 { font-size: 1.1rem; margin: 28px 0 6px; }
+    .muted { color: var(--muted); margin: 0; }
+    a { color: var(--accent); }
+  </style>
+</head>
+<body>
+<main>
+  <article>
+    <img src="logo.png" alt="" width="56" height="56">
+    <h1>SipilDesk</h1>
+    <p class="muted">Aplikasi Windows untuk menyusun laporan proyek konstruksi.</p>
+
+    <h2>Fitur</h2>
+    <ul>
+      <li>Kelola banyak proyek fisik dan pengawasan dalam satu aplikasi.</li>
+      <li>Impor data proyek dan item pekerjaan langsung dari Excel.</li>
+      <li>Susun laporan harian, mingguan, dan bulanan dari file Excel proyek.</li>
+      <li>Sinkron opsional ke Google Drive milik Anda sendiri, sehingga proyek bisa dibuka di komputer lain.
+        Satu proyek hanya bisa diedit di satu perangkat pada satu waktu.</li>
+    </ul>
+
+    <h2>Google Drive</h2>
+    <p>SipilDesk hanya meminta izin <code>drive.file</code>, jadi aplikasi hanya bisa melihat file yang dibuatnya
+      sendiri di folder <b>SipilDesk</b>, bukan isi Drive Anda yang lain. Data dikirim langsung antara komputer
+      Anda dan Google.</p>
+
+    <h2>Unduh</h2>
+    <p>Installer Windows tersedia di halaman
+      <a href="https://github.com/Adiuta/civil-ai-rilis/releases?q=sipildesk&amp;expanded=true">rilis SipilDesk</a>.</p>
+
+    <p><a href="privacy.html">Kebijakan Privasi</a></p>
+  </article>
+</main>
+</body>
+</html>
