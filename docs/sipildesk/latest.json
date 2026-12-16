@@ -1,11 +1,11 @@
 {
-  "version": "1.0.17",
-  "notes": "Dokumen: perbaiki jumlah uji, status pubkey, rilis v1.0.14, rujukan CLAUDE.md",
-  "pub_date": "2026-12-16T05:37:46Z",
+  "version": "1.0.18",
+  "notes": "Laporan Harian otomatis dari Laporan Mingguan",
+  "pub_date": "2026-12-16T06:04:18Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVVVuaTVHbHVNNjlrZkxFRGtlM3pKaWorZU9sK1VOOXQ0MUdJcTVIbU9OZXhUNnFUendnd29Qc0xZa0srVER2a09mdktQNGFlQ1k3bHJhcmtCcGVKZGxNMFJubTVSYkF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3Mzk5NDYzCWZpbGU6U2lwaWxEZXNrXzEuMC4xN194NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjE3CnNBdGJJZ3RrRGl3MW5ZQVhHUTh1L2V6cmFsTkRPQ0NqMWZWTk5xUGxTWXVlQmZJd1pyWjdOREJ6WEF6NnJ4Y0wrOFFZUjZMUDZIYjFWb3RGaWdkVUJ3PT0K",
-      "url": "https://github.com/Adiuta/civil-ai-rilis/releases/download/sipildesk-v1.0.17/SipilDesk_1.0.17_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVVVuaTVHbHVNNjBmaU5BUTNhYUVwS3Y5NEdicjMvTDcxRWZMWG1UcmpPcXprNk1xQlVBdVhaV0cwWENHQjRwajNlcmJ4di9wSnRnTmVrN2N5UmNEbDZqKzRIZWd6dEFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDAxMDU3CWZpbGU6U2lwaWxEZXNrXzEuMC4xOF94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjE4CmdYMlJ0V1ZYOWE5cVNRazIvV3hJTCtBdWJPMjYzQjFrNWNQN3RwcDh3OVRHNmNoMUxHYTcwUzluY3NzbEhSa0dFZVo3RGFHck5oOTk3ejhhenhxaEJ3PT0K",
+      "url": "https://github.com/Adiuta/civil-ai-rilis/releases/download/sipildesk-v1.0.18/SipilDesk_1.0.18_x64-setup.exe"
     }
   }
 }
