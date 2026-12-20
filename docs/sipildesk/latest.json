@@ -1,11 +1,11 @@
 {
-  "version": "1.0.19",
-  "notes": "Laporan Harian: satu tab per minggu, satu halaman per hari",
-  "pub_date": "2026-12-16T06:34:50Z",
+  "version": "1.0.20",
+  "notes": "Dokumen: tandai katalog K3 dan tambah/impor minggu sebagai rilis 1.0.20",
+  "pub_date": "2026-12-20T23:32:01Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVVVuaTVHbHVNNjFnMzZtYVIvNm1Zd21qMkdMWmhrK2NtWFhjVTVKK2hxUUpvdkZzSFNIMVRidjlLdklzVVljeWh5SjZaejd0Tkhna0prNHZmQWo5U0d5UlYxMCtISVFrPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3NDAyODg4CWZpbGU6U2lwaWxEZXNrXzEuMC4xOV94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjE5Cm4vQ1FJcE41YTJ4Q3JITElLRmlnSmhXSFhMQkN3NitybW5ZV1ZGOTg1L2ErbGtHOHNvVFFsRGt4amNKNTlMS1V5cFFuREhiSGtkUURjSVNLM1hlTUF3PT0K",
-      "url": "https://github.com/Adiuta/civil-ai-rilis/releases/download/sipildesk-v1.0.19/SipilDesk_1.0.19_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVVVuaTVHbHVNNjI3RDJZbHRtMTNaSUFrMDVWb2x6TFl2dnlKSmZTeEd4QlVNN1VKeno0aTZsRmNuUy8xOVg2MHdqbGcwNGd1Q0lDQkVWeE00UXVGNGlpVzBrbC9BR1FnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODA5NTIwCWZpbGU6U2lwaWxEZXNrXzEuMC4yMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjIwCk1FeXZMajB0dGR0MzVtMXh1OVovNFJwWm4xQlRZMEdtNlZKVzRoRU90Nk53OTBybDdZU1pRUDg5WDU2U3Z0eWpUbmVDM2VUemhjaUZqUVk0cXovSUN3PT0K",
+      "url": "https://github.com/Adiuta/civil-ai-rilis/releases/download/sipildesk-v1.0.20/SipilDesk_1.0.20_x64-setup.exe"
     }
   }
 }
