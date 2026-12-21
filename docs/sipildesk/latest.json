@@ -1,11 +1,11 @@
 {
-  "version": "1.0.20",
-  "notes": "Dokumen: tandai katalog K3 dan tambah/impor minggu sebagai rilis 1.0.20",
-  "pub_date": "2026-12-20T23:32:01Z",
+  "version": "1.0.21",
+  "notes": "Dokumen: tandai analisa, Backup MC, SC Real, minggu akhir sebagai rilis 1.0.21",
+  "pub_date": "2026-12-21T01:24:19Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVVVuaTVHbHVNNjI3RDJZbHRtMTNaSUFrMDVWb2x6TFl2dnlKSmZTeEd4QlVNN1VKeno0aTZsRmNuUy8xOVg2MHdqbGcwNGd1Q0lDQkVWeE00UXVGNGlpVzBrbC9BR1FnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODA5NTIwCWZpbGU6U2lwaWxEZXNrXzEuMC4yMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjIwCk1FeXZMajB0dGR0MzVtMXh1OVovNFJwWm4xQlRZMEdtNlZKVzRoRU90Nk53OTBybDdZU1pRUDg5WDU2U3Z0eWpUbmVDM2VUemhjaUZqUVk0cXovSUN3PT0K",
-      "url": "https://github.com/Adiuta/civil-ai-rilis/releases/download/sipildesk-v1.0.20/SipilDesk_1.0.20_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVVVuaTVHbHVNNjVmZHp6UDJqcS8wRCs4WGZTNjJQdGU0ckJIMnB1allOKzVJbVNldng0RnJkZytkazg4Y25LWEc3Ni9jVzZZYmd1blliQzZjS2daT3FTejBNQ3h5N2dJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODE2MjU4CWZpbGU6U2lwaWxEZXNrXzEuMC4yMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjIxClJGK2dpenhKY2oxc2R3TjV3UzJKN3VXV2xqbEhaN3FPOVVoY2svUVhkRFRSTVk4VzNTWklLek1VNXJ3Y3grMDFQbm9XUU9sb1RubFkwcC9Vak42QkNBPT0K",
+      "url": "https://github.com/Adiuta/civil-ai-rilis/releases/download/sipildesk-v1.0.21/SipilDesk_1.0.21_x64-setup.exe"
     }
   }
 }
