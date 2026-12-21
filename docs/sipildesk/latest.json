@@ -1,11 +1,11 @@
 {
-  "version": "1.0.23",
-  "notes": "Dokumen: tandai tanda tangan seragam 4 kolom sebagai rilis 1.0.23",
-  "pub_date": "2026-12-21T09:12:56Z",
+  "version": "1.0.24",
+  "notes": "Dokumen: tandai jabatan PPK tanda tangan sebagai rilis 1.0.24",
+  "pub_date": "2026-12-21T09:36:27Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVVVuaTVHbHVNNndtQTExeEhKWE5ON0R5ODl3U3lvejJCankvdElkVm5HbHdnc0ZtRmNGL0E4NzFIbVp6MHBOcTlTeXpwdWRMYXRoWVJoN0wxcVhHZWxTb1ErQ1V6aFE4PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODQ0Mzc1CWZpbGU6U2lwaWxEZXNrXzEuMC4yM194NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjIzCkE3RWFNUDdPOVYveWEzWHJrbEQ3SCtMSDF3cHZmdmVYamN3VjNLcFNuRmdFck5iNVN0Ymo1UnFqUEJ0Q3FjZ1daZE1tbWY4YVlKYVBaNDRYeDYvUkFRPT0K",
-      "url": "https://github.com/Adiuta/civil-ai-rilis/releases/download/sipildesk-v1.0.23/SipilDesk_1.0.23_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVVVuaTVHbHVNNnpUTjFrUVp5TEZnRkZTV3VINmZqK3MzSGtCTDhQVzU4eTl2ZFUrVG8wYUtwSWY5V01SWllLRjRiQ0ZmeTZEUEUvU1M5MlZHbzVSQTMrR3FZc3FuL2c0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODQ1Nzg2CWZpbGU6U2lwaWxEZXNrXzEuMC4yNF94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjI0CkJLZXR6TGhvSkpBQnYzejNoZHdBcTVVaVhKY09XdFZkTWVuN2VMYkVwajRLR2lZWGNSRkF5RkcxTG5XY3F4elFoMXd2TlpMWldQS3dFdUNEenIyVEJBPT0K",
+      "url": "https://github.com/Adiuta/civil-ai-rilis/releases/download/sipildesk-v1.0.24/SipilDesk_1.0.24_x64-setup.exe"
     }
   }
 }
