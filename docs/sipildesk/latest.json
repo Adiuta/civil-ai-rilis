@@ -1,11 +1,11 @@
 {
-  "version": "1.0.28",
-  "notes": "Dokumen: tandai blok PPK persis template sebagai rilis 1.0.28",
-  "pub_date": "2026-12-21T12:32:19Z",
+  "version": "1.0.29",
+  "notes": "Dokumen: tandai judul dan NIP PPK sebagai rilis 1.0.29",
+  "pub_date": "2026-12-21T13:46:12Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVVVuaTVHbHVNNndpL3QzaitKb2wrejBTV3c1VWgycTNqMXdGT0VkNUpYRGxRbHZ3VmEyVTBzZ0MrbmRBQVZiUzl5WWNySll6UGkvNHJCMkgzR3lvTE9YckJvOU9UZHdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODU2MzM1CWZpbGU6U2lwaWxEZXNrXzEuMC4yOF94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjI4CkE3QzJCRXd5UzRjVDIvRkFlVnpJNVpGNkFJdlF2empxZUVucmJnUmE5U0NjWWN6eUJmbDJUZzc0cFVVdDZmL3ZxUUROUzU5cjdQUHJWOVJvZlZWMkJ3PT0K",
-      "url": "https://github.com/Adiuta/civil-ai-rilis/releases/download/sipildesk-v1.0.28/SipilDesk_1.0.28_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVVVuaTVHbHVNNis0YjZNWUQvKzJHSFdlZDFyeG93Z1NjbmtJSTdsV004Q2dWcENkRVM2NWcxQVRtS24vQTFWRkpxbnp2WTdnSjdXS29QUzRZZ1NrRTNrV0J3UjJNOGdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODYwNzcwCWZpbGU6U2lwaWxEZXNrXzEuMC4yOV94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjI5CmVTOUZNZGxjdUU2clhsY0x1QVZRMUdyejh0cE1RZ0dEYVNxbzBRbXZqbHlCV0J4MC9RVFNmUVozUmpYRW5CbWpxZ3l6R1FKNE9EZmNaVDV0c0Fqd0JnPT0K",
+      "url": "https://github.com/Adiuta/civil-ai-rilis/releases/download/sipildesk-v1.0.29/SipilDesk_1.0.29_x64-setup.exe"
     }
   }
 }
