@@ -1,11 +1,11 @@
 {
-  "version": "1.0.26",
-  "notes": "Dokumen: tandai template Fisik baru dan Lampiran bulan terakhir sebagai rilis 1.0.26",
-  "pub_date": "2026-12-21T11:25:47Z",
+  "version": "1.0.27",
+  "notes": "Dokumen: tandai tanda tangan mengikuti template sebagai rilis 1.0.27",
+  "pub_date": "2026-12-21T12:16:09Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVVVuaTVHbHVNNjBjSTVMSDljU0RjbmhUK2VKWjVCUkNMZnRJNkhXYkM2eCtSYmpzMDFUSmFwYVNLZkZIOWhrN2lDcloyNGNudGNMdURDeUFDcERoUzQrTGJRdzZWS0FFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODUyMzQ1CWZpbGU6U2lwaWxEZXNrXzEuMC4yNl94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjI2CkJKZW45ZU41SkpPcEFHeGpQVm5uVUdJRHZ0Q2lhcEN0N2oxaThaWVhISklOVHp4R0pxZUtXekppTXhweCsrMEd2QmlKSVhJK1FWb3MxZlc1Mjh2bUJBPT0K",
-      "url": "https://github.com/Adiuta/civil-ai-rilis/releases/download/sipildesk-v1.0.26/SipilDesk_1.0.26_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVVVuaTVHbHVNNi9CZlhyZHZBaDdNdktOeVJ1MnA3VnI3dnIwS3dYR21ESlk5NFIxYndsZW51Uzc5bkpkQVpkUEJoQmk3Q2Nrazk5VWkwMnRORExGQ3dPWnVPdG1PZWdNPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODU1MzY3CWZpbGU6U2lwaWxEZXNrXzEuMC4yN194NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjI3CmJNK3pYcGNkczNXeGNhbWFmemc2MGk4U3BYYisybWVsL0JNNU1wS2FDeENIdkJtUmxnVG1qelU0cGUwaXJOUjI4OVFITVJ4ZE9sQmIxejhiclcvTENBPT0K",
+      "url": "https://github.com/Adiuta/civil-ai-rilis/releases/download/sipildesk-v1.0.27/SipilDesk_1.0.27_x64-setup.exe"
     }
   }
 }
