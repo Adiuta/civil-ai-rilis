@@ -1,11 +1,11 @@
 {
-  "version": "1.0.35",
-  "notes": "Tampilan khusus HP untuk Android; tampilan Windows tidak berubah",
-  "pub_date": "2026-12-22T09:13:48Z",
-  "platforms": {
-    "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVVVuaTVHbHVNNjFxenhVSTEvMkRoWG5SNEJHSStCK3NqNGlRZHk5dlMrL2hLeUNZSWdwbUVaU1h1NFFWQmxnVWZuWnB2QWFkbDhrMFllL01GN0todUt2UDlqTmJZUHdVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTMwODI1CWZpbGU6U2lwaWxEZXNrXzEuMC4zNV94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjM1CmM2QXhjMmUvdEEzQndiZ1g1bjVoYnREWWtCYWo2VUJ1Q2JndThkcDdyK2RSNFJva0lsNWY0WWFyT1hvNjk0dWZEamxLRzZDVmJUOE9TaGt6Y3pIekJnPT0K",
-      "url": "https://github.com/Adiuta/civil-ai-rilis/releases/download/sipildesk-v1.0.35/SipilDesk_1.0.35_x64-setup.exe"
-    }
-  }
+    "version":  "1.0.36",
+    "notes":  "Laporan akhir satu PDF disusun per bulan, dialog ekspor baru, kurva S rapi, ikon baru",
+    "pub_date":  "2026-12-22T22:32:38Z",
+    "platforms":  {
+                      "windows-x86_64":  {
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVVVuaTVHbHVNNjBmNUJmS2s5TkwwU29PZEg5cS9UbVB1enJ2Z2grYnhNTGt4cmdoTkQrTlpPV2NBTjYzeTNiOWU5WTlXYWRrM0hrcXdZcVZPUStROG1oeE5qcHVvZlFnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTc4NDIzCWZpbGU6U2lwaWxEZXNrXzEuMC4zNl94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjM2CjFyaTlpaHVLK1NvaEd4Zi9jSnRhamk0SlFvdkhRU3owSXZRcE5LVDIwYVBDU3B1ZjRRZHJaRmJHREdzbVJmcmNidnJyTEZweWt6eWxNaXR3Tit0NkJRPT0K",
+                                             "url":  "https://github.com/Adiuta/civil-ai-rilis/releases/download/sipildesk-v1.0.36/SipilDesk_1.0.36_x64-setup.exe"
+                                         }
+                  }
 }
