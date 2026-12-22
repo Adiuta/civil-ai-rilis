@@ -1,11 +1,11 @@
 {
-  "version": "1.0.30",
-  "notes": "Laporan Pengawasan: data kontraktor bisa diubah, dua tab kontrak, import Excel per tab",
-  "pub_date": "2026-12-22T00:37:33Z",
+  "version": "1.0.31",
+  "notes": "Dokumen: tandai tiga tab Data Kontrak sebagai rilis 1.0.31",
+  "pub_date": "2026-12-22T00:55:27Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVVVuaTVHbHVNNjdjM1FYS1pBajVjamxSUHUvb2I1clhHakY3NTZsMFByUUtLWVY4c0tKdTN3SjZXU283eFlIY2Ivc1NaLzZqc3U1ZmdMVHV6WXBvWUZ4MEVsTGFNbUFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3ODk5ODUxCWZpbGU6U2lwaWxEZXNrXzEuMC4zMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjMwCnNBQUtxQXMxbmFEd3ozRUlYSEoxQjgrV1Rzd2dld2JJcXFCdjJ4M2J4M0tVYzh2bDNCbmlQWHNPTWtqclFwTTFSSkhXbEZnQUdFclRhbDFOb3FFM0FBPT0K",
-      "url": "https://github.com/Adiuta/civil-ai-rilis/releases/download/sipildesk-v1.0.30/SipilDesk_1.0.30_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVVVuaTVHbHVNNjd5aTJxWDdTb3hmNEFQTklxMDkralpiWmdnM1ZHUnNyRWN2QitIUENCTjlDNTdmOVA2MStXd1dxUDdJVkJTWmMvWXhadE9jMlFuYUFobkpsbnFwK0FZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTAwOTI0CWZpbGU6U2lwaWxEZXNrXzEuMC4zMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjMxCmphUG1DT3k4cXFIVjAzSityN3k3RGNoMDZJcU1XNjZ4ZVZXZmtEdVM0a252enkySFBEc0lXMzByWUNLZnJEcTJUOTVZM0pZVkpLQkhqOS9DMDJuVkJnPT0K",
+      "url": "https://github.com/Adiuta/civil-ai-rilis/releases/download/sipildesk-v1.0.31/SipilDesk_1.0.31_x64-setup.exe"
     }
   }
 }
