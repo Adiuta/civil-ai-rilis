@@ -1,11 +1,11 @@
 {
-  "version": "1.0.33",
-  "notes": "Ekspor: foto booklet dari konfigurasi, halaman pembatas terisi data proyek",
-  "pub_date": "2026-12-22T02:36:34Z",
+  "version": "1.0.34",
+  "notes": "Dokumen: tandai Cover & pembatas sebagai rilis 1.0.34",
+  "pub_date": "2026-12-22T03:42:39Z",
   "platforms": {
     "windows-x86_64": {
-      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVVVuaTVHbHVNNnlPWTNLaWptSGZFQUtXZTZ1QU5xTjBnTitncEc0b01VZGRJN2FqTVhwUHVYSFY2MXczeDRqSW16QlBFeFhCMURRVWRQZG1FVkpUalhJMW1qa1hReEEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTA2OTkyCWZpbGU6U2lwaWxEZXNrXzEuMC4zM194NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjMzCnRlNVk0c0l0c1l3cUhMbm1QV1lVUmwyeDZPSHpHOXFVS3BETlZTQnVZdkhLZ25ZWUdQN1N0UUxVaS9FZXZZQjgrQjQyVEJTU3JXY2lscXZFbGRQYURBPT0K",
-      "url": "https://github.com/Adiuta/civil-ai-rilis/releases/download/sipildesk-v1.0.33/SipilDesk_1.0.33_x64-setup.exe"
+      "signature": "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVVVuaTVHbHVNNjN6SFZyL0VvWCtIczZJbWEzemhqTTRBeHRuYTdIK0p2ZU1udDE4aGlWWDc2RHA0TU0zWlU2NXBFSXEzMnBSR1dxTGdueEpmK1dBcVlPWS81OHhPYVFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTEwOTU4CWZpbGU6U2lwaWxEZXNrXzEuMC4zNF94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjM0CnJWUFptb3FJdlcrZzExcGxmQ09sUlVabmZJUDR5RS92elZsZkRzOTNUdXFxZ3cwRDBzeDg0R2RrSjkrcGIwRTArSW41M1g4eU5ZbjRhcUk4eEVqbUNRPT0K",
+      "url": "https://github.com/Adiuta/civil-ai-rilis/releases/download/sipildesk-v1.0.34/SipilDesk_1.0.34_x64-setup.exe"
     }
   }
 }
