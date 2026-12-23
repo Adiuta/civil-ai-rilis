@@ -1,11 +1,11 @@
 {
-    "version":  "1.0.37",
-    "notes":  "Laporan Harian: teks risiko dan antisipasi muat di kotaknya, catatan otomatis dihapus",
-    "pub_date":  "2026-12-22T23:22:49Z",
+    "version":  "1.0.38",
+    "notes":  "Laporan addendum, volume dari Backup MC-0, Lampiran Kemajuan ikut tercetak, Time Schedule dan Laporan Harian lebih rapi",
+    "pub_date":  "2026-12-23T01:34:44Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVVVuaTVHbHVNNngzeUFrRXFsZ0FjNmtLWmF4ZWFJcEc2eEdBOFc0dWhPY21jaW5hRzZ2em5sWlVJWnNrQS9tblh1N2MxZndyUlZDb0RrdmtBQWtTLzdMMVEzMUw0OHdZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTgxNzI0CWZpbGU6U2lwaWxEZXNrXzEuMC4zN194NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjM3CjNkSTJGWFl2Q0w4azBHSys4REppemNNc05oYnJlWjhWSWZaYVhPUmpVM1pHYktPaThwMWtad29yL3M5eU9GWUJ6OXU1K3QzeVlzY2F2RzAxN0FiSURBPT0K",
-                                             "url":  "https://github.com/Adiuta/civil-ai-rilis/releases/download/sipildesk-v1.0.37/SipilDesk_1.0.37_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVVVuaTVHbHVNNjR0N1FCY2FNV3JWNkJJMVdZbUdneTdwa0Zjb2hpU000aXg5TVMwYUt6MDg5eHdIQU1IdXVkdWpKSmdjMkRCSURoZlMySkpJNVVDV3FFbTJYYXA2NndnPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk3OTg5MTY4CWZpbGU6U2lwaWxEZXNrXzEuMC4zOF94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjM4Cm9FSDlNTTNsTGozdEN6MVZyMTZSam84TFpJVGNCVmwwVHpuRmhDdk5CZFRKYXRIUXgwTUFOWXBCMTF6U016SkNTM0NWbjB5MjRFczNKYzdWdTNMNENBPT0K",
+                                             "url":  "https://github.com/Adiuta/civil-ai-rilis/releases/download/sipildesk-v1.0.38/SipilDesk_1.0.38_x64-setup.exe"
                                          }
                   }
 }
