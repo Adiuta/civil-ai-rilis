@@ -1,11 +1,11 @@
 {
-    "version":  "1.0.40",
-    "notes":  "Laporan Fisik dibuka di dek ringkasan, centang addendum pindah ke Data proyek, kurva time schedule addendum terputus, update dicek tiap 30 menit",
-    "pub_date":  "2026-12-24T12:16:11Z",
+    "version":  "1.0.41",
+    "notes":  "Dek proyek di semua menu: langkah berikutnya bisa langsung dikerjakan, kurva S dan total RAB tampil di depan",
+    "pub_date":  "2026-12-24T13:13:24Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVVVuaTVHbHVNNnh3d2l3WjRrNUp0RkRqWEtvMmp6M3pxdHlYZ1p3MlVDSXlHcTlNL1dCR1ZEVHc4bjVVZ01EVHM3a2EzcHJCdVdjbW5YZVNTcEZ6RTIzK3JsdVJhZEFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTEwODAxCWZpbGU6U2lwaWxEZXNrXzEuMC40MF94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjQwCnZ1MFBwWllQWHREY3VYZklEdnBUMVowWHVsdXFralFhWHozL0dHMFhzQTJJUVRtQWRMeEVDZjR5dzJ4RXZLOFpsTVZrNVhmZGdpRUU2RzNCQXZFYUJRPT0K",
-                                             "url":  "https://github.com/Adiuta/civil-ai-rilis/releases/download/sipildesk-v1.0.40/SipilDesk_1.0.40_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVVVuaTVHbHVNNjVObk91bWdIdkU1MVJyd1ZJWHVRSHhZbC9SU0JVTlRXa21BZGZxVThxdWU3SkdKYXVtcVNnbXhMUndIUUhpUlRjOVVrMGI5bE8vcURST0hFMFFZQ3cwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTE3OTQ2CWZpbGU6U2lwaWxEZXNrXzEuMC40MV94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjQxCi9Qa0VlN3RzcXBFb2xWYlJRS04rQWFaU0crS0dBc1JOa2lLVE5rZnJTYTFrYVJhSmxlSElaZCtrblNXUG5kaG9mVGZxdUVHRXhnbURIN2lITE1pdkJnPT0K",
+                                             "url":  "https://github.com/Adiuta/civil-ai-rilis/releases/download/sipildesk-v1.0.41/SipilDesk_1.0.41_x64-setup.exe"
                                          }
                   }
 }
