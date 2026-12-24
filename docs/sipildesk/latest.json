@@ -1,11 +1,11 @@
 {
-    "version":  "1.0.39",
-    "notes":  "Laporan Fisik: proyek baru benar-benar kosong, lembar Realisasi Pelaksanaan dan MC-100, addendum dipisah, volume tidak bisa melebihi pekerjaan",
-    "pub_date":  "2026-12-24T09:24:54Z",
+    "version":  "1.0.40",
+    "notes":  "Laporan Fisik dibuka di dek ringkasan, centang addendum pindah ke Data proyek, kurva time schedule addendum terputus, update dicek tiap 30 menit",
+    "pub_date":  "2026-12-24T12:16:11Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVVVuaTVHbHVNNjF1b3dQZUFRTS9LSEFKYk81b1pWZ0dTdmk5V2lTaU14cHZpZDhVQlZUM2xZMmIrdkZiSWx6WWNWb0xJbjlNRTVJeDI1NWd1Y1pHRjlFYmJqRGlhUGc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTA0MjE0CWZpbGU6U2lwaWxEZXNrXzEuMC4zOV94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjM5CnFCbnhWaGY3N3c0NXZPYThFTHdtMFA2Tmw3MkE3MTJoUUV2QVBOYmgrcUs4S3Y5UU5CbTJPRFhDWlljTlhTTW5zMG0rcGllb3ZYQ2E4bDV0ZnFLSkFnPT0K",
-                                             "url":  "https://github.com/Adiuta/civil-ai-rilis/releases/download/sipildesk-v1.0.39/SipilDesk_1.0.39_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVVVuaTVHbHVNNnh3d2l3WjRrNUp0RkRqWEtvMmp6M3pxdHlYZ1p3MlVDSXlHcTlNL1dCR1ZEVHc4bjVVZ01EVHM3a2EzcHJCdVdjbW5YZVNTcEZ6RTIzK3JsdVJhZEFBPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTEwODAxCWZpbGU6U2lwaWxEZXNrXzEuMC40MF94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjQwCnZ1MFBwWllQWHREY3VYZklEdnBUMVowWHVsdXFralFhWHozL0dHMFhzQTJJUVRtQWRMeEVDZjR5dzJ4RXZLOFpsTVZrNVhmZGdpRUU2RzNCQXZFYUJRPT0K",
+                                             "url":  "https://github.com/Adiuta/civil-ai-rilis/releases/download/sipildesk-v1.0.40/SipilDesk_1.0.40_x64-setup.exe"
                                          }
                   }
 }
