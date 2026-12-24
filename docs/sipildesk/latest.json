@@ -1,11 +1,11 @@
 {
-    "version":  "1.0.41",
-    "notes":  "Dek proyek di semua menu: langkah berikutnya bisa langsung dikerjakan, kurva S dan total RAB tampil di depan",
-    "pub_date":  "2026-12-24T13:13:24Z",
+    "version":  "1.0.42",
+    "notes":  "Lembar Backup MC-0, CCO, dan MC-100 memakai susunan baru (Lembar Perhitungan), pertanyaan sebelum hapus/tulis ulang tampil lagi di Windows, dan jalan pintas addendum di dek",
+    "pub_date":  "2026-12-24T14:29:19Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVVVuaTVHbHVNNjVObk91bWdIdkU1MVJyd1ZJWHVRSHhZbC9SU0JVTlRXa21BZGZxVThxdWU3SkdKYXVtcVNnbXhMUndIUUhpUlRjOVVrMGI5bE8vcURST0hFMFFZQ3cwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTE3OTQ2CWZpbGU6U2lwaWxEZXNrXzEuMC40MV94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjQxCi9Qa0VlN3RzcXBFb2xWYlJRS04rQWFaU0crS0dBc1JOa2lLVE5rZnJTYTFrYVJhSmxlSElaZCtrblNXUG5kaG9mVGZxdUVHRXhnbURIN2lITE1pdkJnPT0K",
-                                             "url":  "https://github.com/Adiuta/civil-ai-rilis/releases/download/sipildesk-v1.0.41/SipilDesk_1.0.41_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVVVuaTVHbHVNNnowZ1N0Q1BRR3kzd3B3MmFPNkdWUmRDeVRNNnpaTUkxUDNyZHdxSys2cnhpNEU1TU1Wdk00TzRTUWc2M245ZmJvZEpGRkpHMWVBUVMvOWUzTlhvcXdJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MTIyNTEyCWZpbGU6U2lwaWxEZXNrXzEuMC40Ml94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjQyCkQrQ2ZPQWlnMndIbVB1TjB2SWZVTUt2WE4zaXJvUy9GdjdqekR1YVNBSmRoRTUwR2QwNWdYYkg4a3VreDBFdW8xOEdQTWtEbmdpZE1yVVA4N2ljU0FBPT0K",
+                                             "url":  "https://github.com/Adiuta/civil-ai-rilis/releases/download/sipildesk-v1.0.42/SipilDesk_1.0.42_x64-setup.exe"
                                          }
                   }
 }
