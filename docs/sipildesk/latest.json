@@ -1,11 +1,11 @@
 {
-    "version":  "1.0.43",
-    "notes":  "Menu baru Hitung Struktur sesuai SNI, ikut sinkron Google Drive antarperangkat",
-    "pub_date":  "2026-12-30T03:07:52Z",
+    "version":  "1.0.44",
+    "notes":  "Model 3D struktur dan kap baja ringan, ekspor IFC, DXF, DWG; View dan Edit Laporan Fisik",
+    "pub_date":  "2026-12-31T16:06:24Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVVVuaTVHbHVNNjhIWXpGTy9OaGR6bkNvdWlVdmFnTmc4d3pEL3BGUVY2US9DVjBXK2lVa1NsVnA3WW1DQWVYS2VyMnZEYkNHYkNqTDdYSW85eHM2V05jU1NJUEg0R1FRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NTk5NzgzCWZpbGU6U2lwaWxEZXNrXzEuMC40M194NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjQzCnV3T1U1c240VWQ2ZG5veXduaTE0NUpUQnQySERlSDNvZGhoQmhTMUdzSXYydTlhUTA3MTFTQkpvYS9ra2pQMEVsVW9xeHl3V21EZ0hwMTRBVnprbkNBPT0K",
-                                             "url":  "https://github.com/Adiuta/civil-ai-rilis/releases/download/sipildesk-v1.0.43/SipilDesk_1.0.43_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVVVuaTVHbHVNNnpiSkZiYzA3ZjNDTUloVGNyY2NSNTAvMi82YTJteHE3M3F0YUFzTWV3cEVZODRUNVFlNU0xQUFOdFprMUE4TXNYUUMzT0JSWldIb2hMNHFOZmdHQlFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzMyODExCWZpbGU6U2lwaWxEZXNrXzEuMC40NF94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjQ0CjNUMlh0enVNU1NJU2x1Rk1PY2NtRnFMbHU2QWVsaDFldnVscVBCNDFDclJTZklvdTY2dFlseHM2ZWI4bW1tR3VzUmEzVnNBY3o3QXZ1TzgxVStYdkNBPT0K",
+                                             "url":  "https://github.com/Adiuta/civil-ai-rilis/releases/download/sipildesk-v1.0.44/SipilDesk_1.0.44_x64-setup.exe"
                                          }
                   }
 }
