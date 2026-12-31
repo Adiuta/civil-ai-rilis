@@ -1,11 +1,11 @@
 {
-    "version":  "1.0.44",
-    "notes":  "Model 3D struktur dan kap baja ringan, ekspor IFC, DXF, DWG; View dan Edit Laporan Fisik",
-    "pub_date":  "2026-12-31T16:06:24Z",
+    "version":  "1.0.45",
+    "notes":  "Merge pull request #3 from Adiuta/claude/gaya-desktop",
+    "pub_date":  "2026-12-31T17:23:18Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVVVuaTVHbHVNNnpiSkZiYzA3ZjNDTUloVGNyY2NSNTAvMi82YTJteHE3M3F0YUFzTWV3cEVZODRUNVFlNU0xQUFOdFprMUE4TXNYUUMzT0JSWldIb2hMNHFOZmdHQlFZPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzMyODExCWZpbGU6U2lwaWxEZXNrXzEuMC40NF94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjQ0CjNUMlh0enVNU1NJU2x1Rk1PY2NtRnFMbHU2QWVsaDFldnVscVBCNDFDclJTZklvdTY2dFlseHM2ZWI4bW1tR3VzUmEzVnNBY3o3QXZ1TzgxVStYdkNBPT0K",
-                                             "url":  "https://github.com/Adiuta/civil-ai-rilis/releases/download/sipildesk-v1.0.44/SipilDesk_1.0.44_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVVVuaTVHbHVNNi83clFubi9URVgza3FzMkVFRjhvSWpPb2FMV3RMR3FwTGVST0Fad0JOckszUURuSFRXeFJwVjJtSll4VTNiYVNCbVEyMFo0bnhxYjNUYTN3ZWNwVEFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzM3NjkzCWZpbGU6U2lwaWxEZXNrXzEuMC40NV94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjQ1CkdiMHZCNDJjS1pmNmZUcEkzY2FQZ0ZaZ0lHSmlzQlViVnlXTzM1M2dubWlTTHpHS3poZlAvWlNPVHMremZJeWk0VnVmTVpxVk44OXZwTzJoTytGS0JBPT0K",
+                                             "url":  "https://github.com/Adiuta/civil-ai-rilis/releases/download/sipildesk-v1.0.45/SipilDesk_1.0.45_x64-setup.exe"
                                          }
                   }
 }
