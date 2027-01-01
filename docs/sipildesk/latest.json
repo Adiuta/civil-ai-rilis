@@ -1,11 +1,11 @@
 {
-    "version":  "1.0.46",
-    "notes":  "Catatan: cabang pekerjaan fisik sudah di main",
-    "pub_date":  "2027-01-01T07:43:58Z",
+    "version":  "1.0.47",
+    "notes":  "Catatan: alur tambah pekerjaan fisik sudah di main",
+    "pub_date":  "2027-01-01T09:38:51Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVVVuaTVHbHVNNjZzcHo4WWp1T2EvRS9uYTVwa3BwTUF6Y2lEbExOaU5wVXZJTmZadW9QcHNWdmxmVjIrOE1uWnl3ZnJ4MmdKVTE1MHIySFdhU0FwUFd5bFNNRGdjYlFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Nzg2NDM0CWZpbGU6U2lwaWxEZXNrXzEuMC40Nl94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjQ2Cnc1RTd1bUZlWEkxQ3B0MzJoc2JBamdzdlk1VTBEMTZNbFBXckt4aThqd0FFQXkyZHVMNTVUaTBGbXQ2ZXE2M1FVeUtGSkVnTnFtTnc3SGdwVnlyUER3PT0K",
-                                             "url":  "https://github.com/Adiuta/civil-ai-rilis/releases/download/sipildesk-v1.0.46/SipilDesk_1.0.46_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVVVuaTVHbHVNNjlIakJSbWZGcTQ4U3h4NGRhSFA2NmVoNktINzBSSDJDbVlXRVdHL2N0VUZnaDhCUG9Jb0crSUJOQWhiNTRNWGN3WGdzMW5hRlRuK1gxN3QwNWVodWc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Nzk0OTk0CWZpbGU6U2lwaWxEZXNrXzEuMC40N194NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjQ3CndUbDdlQlRHcEVyTVZHd2IrVjdlRkhrM1NTUFMxRnhkQkdPd1BGRE8ybDZYdk1TREd1a085cDJ2VS9iRjhVeHhrRWl0Q2xnWEloMWxNZkZlcjRLUkRnPT0K",
+                                             "url":  "https://github.com/Adiuta/civil-ai-rilis/releases/download/sipildesk-v1.0.47/SipilDesk_1.0.47_x64-setup.exe"
                                          }
                   }
 }
