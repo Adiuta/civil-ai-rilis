@@ -1,0 +1,13 @@
+{
+    "version":  "1.0.270101",
+    "kode":  27010114,
+    "notes":  "Catatan: cabang pekerjaan fisik sudah di main",
+    "pub_date":  "2027-01-01T07:48:00Z",
+    "sertifikat":  "b1e5ff82f2c275a6b3bd93e688e35d7c1dcc15bcf2fadd963c5a3bc733242df0",
+    "platforms":  {
+                      "android-aarch64":  {
+                                              "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVVVuaTVHbHVNNjVDclZrbFZMaTRxelVWdm1LaHRIcUJ3VlB6VklYZHpxNmtzcXQxcEtxN0lOYUl5R1pPOUJLUEUxRHJGamNYYWw4d0tVK0tOcWtwWmFhVHNOaVBGNkF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Nzg5NDg1CWZpbGU6U2lwaWxEZXNrXzEuMC4yNzAxMDFfYW5kcm9pZC1hcm02NC5hcGsKUk8wa1pET2M2UnI2eDhic3ZTT1puTXJWMXlrMjh1K3d1S21XUVo3WlF0T1pJNlk5U0NGZ0wxRCtva0pMNHk5NUVkK3VWMERaeUl2Sk82NXduT0pKQmc9PQo=",
+                                              "url":  "https://github.com/Adiuta/civil-ai-rilis/releases/download/sipildesk-android-v1.0.270101-27010114/SipilDesk_1.0.270101_android-arm64.apk"
+                                          }
+                  }
+}
