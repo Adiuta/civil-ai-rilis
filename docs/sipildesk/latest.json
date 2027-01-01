@@ -1,11 +1,11 @@
 {
-    "version":  "1.0.45",
-    "notes":  "Merge pull request #3 from Adiuta/claude/gaya-desktop",
-    "pub_date":  "2026-12-31T17:23:18Z",
+    "version":  "1.0.46",
+    "notes":  "Catatan: cabang pekerjaan fisik sudah di main",
+    "pub_date":  "2027-01-01T07:43:58Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVVVuaTVHbHVNNi83clFubi9URVgza3FzMkVFRjhvSWpPb2FMV3RMR3FwTGVST0Fad0JOckszUURuSFRXeFJwVjJtSll4VTNiYVNCbVEyMFo0bnhxYjNUYTN3ZWNwVEFVPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NzM3NjkzCWZpbGU6U2lwaWxEZXNrXzEuMC40NV94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjQ1CkdiMHZCNDJjS1pmNmZUcEkzY2FQZ0ZaZ0lHSmlzQlViVnlXTzM1M2dubWlTTHpHS3poZlAvWlNPVHMremZJeWk0VnVmTVpxVk44OXZwTzJoTytGS0JBPT0K",
-                                             "url":  "https://github.com/Adiuta/civil-ai-rilis/releases/download/sipildesk-v1.0.45/SipilDesk_1.0.45_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVVVuaTVHbHVNNjZzcHo4WWp1T2EvRS9uYTVwa3BwTUF6Y2lEbExOaU5wVXZJTmZadW9QcHNWdmxmVjIrOE1uWnl3ZnJ4MmdKVTE1MHIySFdhU0FwUFd5bFNNRGdjYlFRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Nzg2NDM0CWZpbGU6U2lwaWxEZXNrXzEuMC40Nl94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjQ2Cnc1RTd1bUZlWEkxQ3B0MzJoc2JBamdzdlk1VTBEMTZNbFBXckt4aThqd0FFQXkyZHVMNTVUaTBGbXQ2ZXE2M1FVeUtGSkVnTnFtTnc3SGdwVnlyUER3PT0K",
+                                             "url":  "https://github.com/Adiuta/civil-ai-rilis/releases/download/sipildesk-v1.0.46/SipilDesk_1.0.46_x64-setup.exe"
                                          }
                   }
 }
