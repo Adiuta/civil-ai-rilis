@@ -1,11 +1,11 @@
 {
-    "version":  "1.0.47",
-    "notes":  "Catatan: alur tambah pekerjaan fisik sudah di main",
-    "pub_date":  "2027-01-01T09:38:51Z",
+    "version":  "1.0.48",
+    "notes":  "Catatan: impor backup CCO masuk main",
+    "pub_date":  "2027-01-02T01:24:13Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVVVuaTVHbHVNNjlIakJSbWZGcTQ4U3h4NGRhSFA2NmVoNktINzBSSDJDbVlXRVdHL2N0VUZnaDhCUG9Jb0crSUJOQWhiNTRNWGN3WGdzMW5hRlRuK1gxN3QwNWVodWc0PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Nzk0OTk0CWZpbGU6U2lwaWxEZXNrXzEuMC40N194NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjQ3CndUbDdlQlRHcEVyTVZHd2IrVjdlRkhrM1NTUFMxRnhkQkdPd1BGRE8ybDZYdk1TREd1a085cDJ2VS9iRjhVeHhrRWl0Q2xnWEloMWxNZkZlcjRLUkRnPT0K",
-                                             "url":  "https://github.com/Adiuta/civil-ai-rilis/releases/download/sipildesk-v1.0.47/SipilDesk_1.0.47_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVVVuaTVHbHVNNjdZYTlXVkxkNzNqUDA0V0NnQ1JhMitXV1pzNXFtWlNVU3pPc2E5QzZiNEFPaG9yUFkyZkg4SG5zYm9wa0FyNUNnQlh6aUtJaVZoTExxVk5aTDJTVHdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODUxMjEzCWZpbGU6U2lwaWxEZXNrXzEuMC40OF94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjQ4Ck16dnpRQmdOZU5SQjVteTNrcDhDdFRrL0N6emFVbC9ucWx3K3Z6QTd5U2R0RVVidjBLaEVSWldYTFEvU2JEeU50Tk85cWtBNGNIR2U3NGFqZldXZUNRPT0K",
+                                             "url":  "https://github.com/Adiuta/civil-ai-rilis/releases/download/sipildesk-v1.0.48/SipilDesk_1.0.48_x64-setup.exe"
                                          }
                   }
 }
