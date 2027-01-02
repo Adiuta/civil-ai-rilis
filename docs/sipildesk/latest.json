@@ -1,11 +1,11 @@
 {
-    "version":  "1.0.48",
-    "notes":  "Catatan: impor backup CCO masuk main",
-    "pub_date":  "2027-01-02T01:24:13Z",
+    "version":  "1.0.49",
+    "notes":  "Kurva S Laporan Fisik pas di garis tabel, tulisan SPK utuh di PDF",
+    "pub_date":  "2027-01-02T04:26:17Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVVVuaTVHbHVNNjdZYTlXVkxkNzNqUDA0V0NnQ1JhMitXV1pzNXFtWlNVU3pPc2E5QzZiNEFPaG9yUFkyZkg4SG5zYm9wa0FyNUNnQlh6aUtJaVZoTExxVk5aTDJTVHdFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODUxMjEzCWZpbGU6U2lwaWxEZXNrXzEuMC40OF94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjQ4Ck16dnpRQmdOZU5SQjVteTNrcDhDdFRrL0N6emFVbC9ucWx3K3Z6QTd5U2R0RVVidjBLaEVSWldYTFEvU2JEeU50Tk85cWtBNGNIR2U3NGFqZldXZUNRPT0K",
-                                             "url":  "https://github.com/Adiuta/civil-ai-rilis/releases/download/sipildesk-v1.0.48/SipilDesk_1.0.48_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVVVuaTVHbHVNNjdpMnRncG0wc3gxT24zazM0M3p0N0MrbFVqbkU5MkNZT0NkdlgrUnhreWZXWFp0c3FtMzh2VnpBeTM5WThvbXZ2T2xSa2tkU3kyNUd0NENBRGszYkEwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODYyNDQ0CWZpbGU6U2lwaWxEZXNrXzEuMC40OV94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjQ5CjQ0LzNCUUYxT2RLN2w4dzkzNmlpdnc4N2xNak5vZmtCcmJyYjFkeEY4RS9Tdkp6d2NmbVlEeXoyTEdQR2xpRVhHanYvcytCR2hRbmtXOEN6Wm5UdEJ3PT0K",
+                                             "url":  "https://github.com/Adiuta/civil-ai-rilis/releases/download/sipildesk-v1.0.49/SipilDesk_1.0.49_x64-setup.exe"
                                          }
                   }
 }
