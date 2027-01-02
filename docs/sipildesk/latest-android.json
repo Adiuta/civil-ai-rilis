@@ -1,13 +1,13 @@
 {
     "version":  "1.0.270102",
-    "kode":  27010208,
-    "notes":  "Catatan: impor backup CCO masuk main",
-    "pub_date":  "2027-01-02T01:22:02Z",
+    "kode":  27010215,
+    "notes":  "Daftar proyek: tag warna dan tampilan list",
+    "pub_date":  "2027-01-02T08:06:44Z",
     "sertifikat":  "b1e5ff82f2c275a6b3bd93e688e35d7c1dcc15bcf2fadd963c5a3bc733242df0",
     "platforms":  {
                       "android-aarch64":  {
-                                              "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVVVuaTVHbHVNNncvdnFTb09mSCtMd3hiOFpET21JODloSTI3T2tWQ2FGUkdQUExtZzkrUEJNQ2V1ajloUFVXYkxIZ3VyYTdLMWpsQytaeElQcWFzY1Y1ZEpxNmFpRXdRPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODUyNDk4CWZpbGU6U2lwaWxEZXNrXzEuMC4yNzAxMDJfYW5kcm9pZC1hcm02NC5hcGsKb1duNVhiVG41eVU2dEh2eWJsd1ByTE5yZWhlSGpKN2cycm9tZng2ZTZXNFFvUGVPejdxdDQvVXRPVjRIb2R6dTdXWDJtazBuU1VCZXZsNlZYeXZHQVE9PQo=",
-                                              "url":  "https://github.com/Adiuta/civil-ai-rilis/releases/download/sipildesk-android-v1.0.270102-27010208/SipilDesk_1.0.270102_android-arm64.apk"
+                                              "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVVVuaTVHbHVNNnh5R0tHWnpGN2VXSjNGcE1PY1ZJaFRKd2ZiZzZvc1BDeEFERWpMSTg4VGRyS2RRNnVhV3hpZWdlc3JaYlBDOGkreno1UHlXUTFBQUtLc2RyZjQ1bVFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODc3MTE4CWZpbGU6U2lwaWxEZXNrXzEuMC4yNzAxMDJfYW5kcm9pZC1hcm02NC5hcGsKOGl1eGIvQ0pBODRRQXVLM015NkpXcU83UkJEcDRac0ZzUWMxZzhwd0lmNFkwM3BndlpHQTBBYTVoUnJOZTRHTjRsNW83TmJiQW9GZUJVbTI5N1hERHc9PQo=",
+                                              "url":  "https://github.com/Adiuta/civil-ai-rilis/releases/download/sipildesk-android-v1.0.270102-27010215/SipilDesk_1.0.270102_android-arm64.apk"
                                           }
                   }
 }
