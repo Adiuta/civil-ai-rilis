@@ -1,11 +1,11 @@
 {
-    "version":  "1.0.50",
-    "notes":  "Daftar proyek: tag warna dan tampilan list",
-    "pub_date":  "2027-01-02T08:03:20Z",
+    "version":  "1.0.51",
+    "notes":  "Laporan harian: volume seimbang otomatis dengan mingguan, penanda selisih, dan hitung ulang tenaga/bahan/alat/K3 lewat klik kanan",
+    "pub_date":  "2027-01-02T14:26:43Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVVVuaTVHbHVNNno4Qkt6WE4wQ1J4a3g4T0l0OURhZ2ZzRXdad24zZFl0T0dXSkpUUDBWTkpZSStWdS9aQ2UwM3d6SS96MTE1TDBVS0tuN0JQaTlYTnZ5QkNSNmlYUUFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODc2MzM5CWZpbGU6U2lwaWxEZXNrXzEuMC41MF94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjUwCnNYZENZaFdUL1hISlJPVExFR2hqb0VtOXZ5UVZWa3BSNWErTjF2TGJ2cHd1c28wZndKenRHMEhJUG1nTFZaK0ZnN252ZGdCV0V1VXhXT2Z5aUdDeUR3PT0K",
-                                             "url":  "https://github.com/Adiuta/civil-ai-rilis/releases/download/sipildesk-v1.0.50/SipilDesk_1.0.50_x64-setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVSVVVuaTVHbHVNNnpCa245dTIwV1NuWkZGL2xtVFpoNDljbTRUcXhJWWI5Qnl5NmhsUXVycitLQUlKK2NIVnMwT3o0SXVWUjVrOWRaWkFaS0NXbEU3Q3JVYk4vZGVkV3dvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4ODk5OTYyCWZpbGU6U2lwaWxEZXNrXzEuMC41MV94NjQtc2V0dXAuZXhlCXZlcnNpb246MS4wLjUxClJKN3RvTW5naE8vUDQyNjVwMUlLb1RodSs3R1ZmZGZYZ3VMaWtmMFFMNWZkcnpMK0NyMU54Z2dZU01Cd05WQWZSTDU3VGVZeFYyYW5OZkpkS05WNUJnPT0K",
+                                             "url":  "https://github.com/Adiuta/civil-ai-rilis/releases/download/sipildesk-v1.0.51/SipilDesk_1.0.51_x64-setup.exe"
                                          }
                   }
 }
